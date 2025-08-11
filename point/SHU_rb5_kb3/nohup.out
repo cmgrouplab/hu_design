@@ -1,0 +1,1231 @@
+initial sampling S2....
+0 	  0.250000 
+1 	  0.124875 
+2 	  0.047230 
+3 	  0.055005 
+4 	  0.065478 
+5 	  0.065251 
+6 	  0.062198 
+7 	  0.061267 
+8 	  0.061987 
+9 	  0.063100 
+10 	  0.063051 
+11 	  0.062427 
+12 	  0.062043 
+13 	  0.062442 
+14 	  0.062792 
+15 	  0.062747 
+16 	  0.062339 
+17 	  0.062303 
+18 	  0.062550 
+19 	  0.062679 
+20 	  0.062524 
+21 	  0.062421 
+22 	  0.062381 
+23 	  0.062531 
+24 	  0.062603 
+25 	  0.062524 
+26 	  0.062416 
+27 	  0.062439 
+28 	  0.062538 
+29 	  0.062596 
+30 	  0.062483 
+31 	  0.062437 
+32 	  0.062454 
+33 	  0.062545 
+34 	  0.062535 
+35 	  0.062476 
+36 	  0.062457 
+37 	  0.062535 
+38 	  0.062541 
+39 	  0.062523 
+40 	  0.062453 
+41 	  0.062504 
+42 	  0.062487 
+43 	  0.062516 
+44 	  0.062514 
+45 	  0.062506 
+46 	  0.062517 
+47 	  0.062530 
+48 	  0.062546 
+49 	  0.062526 
+50 	  0.062480 
+51 	  0.062488 
+52 	  0.062554 
+53 	  0.062523 
+54 	  0.062506 
+55 	  0.062440 
+56 	  0.062495 
+57 	  0.062495 
+58 	  0.062547 
+59 	  0.062512 
+60 	  0.062475 
+61 	  0.062529 
+62 	  0.062501 
+63 	  0.062535 
+Spectral density: 
+1.76208
+1.76208
+-0.823445
+0.64599
+0.0640435
+-0.170098
+0.0752817
+-0.0961935
+-0.101029
+0.147309
+-0.190594
+0.197078
+-0.0432073
+-0.0395149
+0.0164993
+0.066541
+-0.0337067
+-0.0340219
+0.0807256
+-0.0902945
+0.0385812
+-0.0626855
+-0.00497976
+0.0542255
+-0.0747213
+0.0829104
+-0.0309672
+0.739464
+0.992809
+0.932887
+0.894345
+0.842263
+0.912292
+0.75377
+0.745653
+0.766058
+0.727322
+0.685818
+0.693082
+0.59138
+0.577345
+0.504736
+0.503783
+0.447682
+0.421394
+0.400049
+0.329909
+0.314354
+0.263731
+0.253299
+0.223888
+0.238585
+0.133039
+0.192323
+0.114031
+0.144471
+0.0831953
+0.109915
+0.0661529
+0.0552815
+0.0846462
+0.0157105
+0.0497452
+0.0390057
+Imaginary part of F: 
+0
+-3.3083e-06
+-8.14213e-06
+-2.12242e-05
+-2.36393e-05
+-2.04992e-05
+-2.10142e-05
+-3.26279e-05
+-5.15041e-05
+-4.68088e-05
+-6.35031e-05
+-3.91071e-05
+-3.61665e-05
+-3.26715e-05
+-0.000572134
+-0.00350294
+-0.00694548
+-0.0108704
+-0.0149702
+-0.0195316
+-0.0243563
+-0.0291205
+-0.033905
+-0.0386561
+-0.0431814
+-0.0474451
+-0.0516356
+-0.0554565
+-0.0591115
+-0.0625037
+-0.0656278
+-0.0686522
+Real part of F: 
+0
+-2.85129e-05
+-0.000114609
+-0.000255455
+-0.000455305
+-0.000727503
+-0.00108132
+-0.00152254
+-0.00205845
+-0.00272107
+-0.00354269
+-0.00458531
+-0.00595791
+-0.00787711
+-0.0105943
+-0.0133066
+-0.0152441
+-0.0165397
+-0.0172663
+-0.0174136
+-0.016815
+-0.0154884
+-0.0134832
+-0.0107357
+-0.00723049
+-0.0030074
+0.0020455
+0.00808597
+0.0153327
+0.0243593
+0.0363695
+0.0548742
+Epsilon: 
+(1.42857,0)
+(1.42864,8.12609e-06)
+(1.42885,2.00191e-05)
+(1.4292,5.22684e-05)
+(1.42969,5.83496e-05)
+(1.43037,5.07575e-05)
+(1.43124,5.2245e-05)
+(1.43234,8.15333e-05)
+(1.43369,0.000129503)
+(1.43536,0.000118607)
+(1.43745,0.000162458)
+(1.44013,0.000101278)
+(1.44372,9.51938e-05)
+(1.44883,8.79867e-05)
+(1.45626,0.00159228)
+(1.46372,0.010075)
+(1.46869,0.0204359)
+(1.47121,0.0324195)
+(1.47135,0.0448666)
+(1.46882,0.0582781)
+(1.46322,0.0715323)
+(1.45505,0.0833161)
+(1.44474,0.0936265)
+(1.43257,0.102084)
+(1.41917,0.108187)
+(1.40509,0.112048)
+(1.39024,0.114112)
+(1.37501,0.113879)
+(1.35915,0.111813)
+(1.34228,0.107563)
+(1.32336,0.100619)
+(1.29926,0.0895545)
+*****************************************
+Staring the simulated annealing reconstruction process...
+Stage 1 with T = 9.5e-11
+1 th change of temperature has finished... 
+The acceptance rate: 0.261523
+The energy E = 0.00554669
+*************************************************
+Stage 2 with T = 9.025e-11
+2 th change of temperature has finished... 
+The acceptance rate: 0.132206
+The energy E = 0.00437504
+*************************************************
+Stage 3 with T = 8.57375e-11
+3 th change of temperature has finished... 
+The acceptance rate: 0.0982199
+The energy E = 0.00366807
+*************************************************
+Stage 4 with T = 8.14506e-11
+4 th change of temperature has finished... 
+The acceptance rate: 0.0777607
+The energy E = 0.0032223
+*************************************************
+Stage 5 with T = 7.73781e-11
+5 th change of temperature has finished... 
+The acceptance rate: 0.0621471
+The energy E = 0.0029347
+*************************************************
+Stage 6 with T = 7.35092e-11
+6 th change of temperature has finished... 
+The acceptance rate: 0.0502901
+The energy E = 0.00274337
+*************************************************
+Stage 7 with T = 6.98337e-11
+7 th change of temperature has finished... 
+The acceptance rate: 0.0407009
+The energy E = 0.00261471
+*************************************************
+Stage 8 with T = 6.6342e-11
+8 th change of temperature has finished... 
+The acceptance rate: 0.0329609
+The energy E = 0.00252549
+*************************************************
+Stage 9 with T = 6.30249e-11
+9 th change of temperature has finished... 
+The acceptance rate: 0.0275793
+The energy E = 0.00245979
+*************************************************
+Stage 10 with T = 5.98737e-11
+10 th change of temperature has finished... 
+The acceptance rate: 0.0232716
+The energy E = 0.00240905
+*************************************************
+Stage 11 with T = 5.688e-11
+11 th change of temperature has finished... 
+The acceptance rate: 0.0198393
+The energy E = 0.00236904
+*************************************************
+Stage 12 with T = 5.4036e-11
+12 th change of temperature has finished... 
+The acceptance rate: 0.0171547
+The energy E = 0.00233722
+*************************************************
+Stage 13 with T = 5.13342e-11
+13 th change of temperature has finished... 
+The acceptance rate: 0.0152626
+The energy E = 0.0023102
+*************************************************
+Stage 14 with T = 4.87675e-11
+14 th change of temperature has finished... 
+The acceptance rate: 0.0134583
+The energy E = 0.00228749
+*************************************************
+Stage 15 with T = 4.63291e-11
+15 th change of temperature has finished... 
+The acceptance rate: 0.0120115
+The energy E = 0.00226822
+*************************************************
+Stage 16 with T = 4.40127e-11
+16 th change of temperature has finished... 
+The acceptance rate: 0.0108805
+The energy E = 0.00225159
+*************************************************
+Stage 17 with T = 4.1812e-11
+17 th change of temperature has finished... 
+The acceptance rate: 0.00958061
+The energy E = 0.00223762
+*************************************************
+Stage 18 with T = 3.97214e-11
+18 th change of temperature has finished... 
+The acceptance rate: 0.00892258
+The energy E = 0.00222501
+*************************************************
+Stage 19 with T = 3.77354e-11
+19 th change of temperature has finished... 
+The acceptance rate: 0.00822258
+The energy E = 0.00221349
+*************************************************
+Stage 20 with T = 3.58486e-11
+20 th change of temperature has finished... 
+The acceptance rate: 0.00741863
+The energy E = 0.00220342
+*************************************************
+Stage 21 with T = 3.40562e-11
+21 th change of temperature has finished... 
+The acceptance rate: 0.00705242
+The energy E = 0.00219415
+*************************************************
+Stage 22 with T = 3.23534e-11
+22 th change of temperature has finished... 
+The acceptance rate: 0.00658894
+The energy E = 0.00218578
+*************************************************
+Stage 23 with T = 3.07357e-11
+23 th change of temperature has finished... 
+The acceptance rate: 0.00608253
+The energy E = 0.00217813
+*************************************************
+Stage 24 with T = 2.91989e-11
+24 th change of temperature has finished... 
+The acceptance rate: 0.0057888
+The energy E = 0.00217103
+*************************************************
+Stage 25 with T = 2.7739e-11
+25 th change of temperature has finished... 
+The acceptance rate: 0.00541019
+The energy E = 0.00216479
+*************************************************
+Stage 26 with T = 2.6352e-11
+26 th change of temperature has finished... 
+The acceptance rate: 0.00504303
+The energy E = 0.00215885
+*************************************************
+Stage 27 with T = 2.50344e-11
+27 th change of temperature has finished... 
+The acceptance rate: 0.00488949
+The energy E = 0.00215324
+*************************************************
+Stage 28 with T = 2.37827e-11
+28 th change of temperature has finished... 
+The acceptance rate: 0.00452518
+The energy E = 0.0021482
+*************************************************
+Stage 29 with T = 2.25936e-11
+29 th change of temperature has finished... 
+The acceptance rate: 0.00435162
+The energy E = 0.00214316
+*************************************************
+Stage 30 with T = 2.14639e-11
+30 th change of temperature has finished... 
+The acceptance rate: 0.00405121
+The energy E = 0.0021388
+*************************************************
+Stage 31 with T = 2.03907e-11
+31 th change of temperature has finished... 
+The acceptance rate: 0.00392628
+The energy E = 0.0021346
+*************************************************
+Stage 32 with T = 1.93711e-11
+32 th change of temperature has finished... 
+The acceptance rate: 0.00365543
+The energy E = 0.00213074
+*************************************************
+Stage 33 with T = 1.84026e-11
+33 th change of temperature has finished... 
+The acceptance rate: 0.00353146
+The energy E = 0.00212708
+*************************************************
+Stage 34 with T = 1.74825e-11
+34 th change of temperature has finished... 
+The acceptance rate: 0.00335789
+The energy E = 0.00212364
+*************************************************
+Stage 35 with T = 1.66083e-11
+35 th change of temperature has finished... 
+The acceptance rate: 0.0031414
+The energy E = 0.00212044
+*************************************************
+Stage 36 with T = 1.57779e-11
+36 th change of temperature has finished... 
+The acceptance rate: 0.00310993
+The energy E = 0.00211736
+*************************************************
+Stage 37 with T = 1.4989e-11
+37 th change of temperature has finished... 
+The acceptance rate: 0.00300694
+The energy E = 0.00211442
+*************************************************
+Stage 38 with T = 1.42396e-11
+38 th change of temperature has finished... 
+The acceptance rate: 0.00290966
+The energy E = 0.00211149
+*************************************************
+Stage 39 with T = 1.35276e-11
+39 th change of temperature has finished... 
+The acceptance rate: 0.00281715
+The energy E = 0.00210878
+*************************************************
+Stage 40 with T = 1.28512e-11
+40 th change of temperature has finished... 
+The acceptance rate: 0.0026865
+The energy E = 0.00210621
+*************************************************
+Stage 41 with T = 1.22087e-11
+41 th change of temperature has finished... 
+The acceptance rate: 0.00255299
+The energy E = 0.00210382
+*************************************************
+Stage 42 with T = 1.15982e-11
+42 th change of temperature has finished... 
+The acceptance rate: 0.00249386
+The energy E = 0.00210146
+*************************************************
+Stage 43 with T = 1.10183e-11
+43 th change of temperature has finished... 
+The acceptance rate: 0.00240326
+The energy E = 0.00209916
+*************************************************
+Stage 44 with T = 1.04674e-11
+44 th change of temperature has finished... 
+The acceptance rate: 0.00237656
+The energy E = 0.00209703
+*************************************************
+Stage 45 with T = 9.94403e-12
+45 th change of temperature has finished... 
+The acceptance rate: 0.00222397
+The energy E = 0.00209501
+*************************************************
+Stage 46 with T = 9.44682e-12
+46 th change of temperature has finished... 
+The acceptance rate: 0.00215721
+The energy E = 0.00209306
+*************************************************
+Stage 47 with T = 8.97448e-12
+47 th change of temperature has finished... 
+The acceptance rate: 0.00215244
+The energy E = 0.00209114
+*************************************************
+Stage 48 with T = 8.52576e-12
+48 th change of temperature has finished... 
+The acceptance rate: 0.00207615
+The energy E = 0.00208924
+*************************************************
+Stage 49 with T = 8.09947e-12
+49 th change of temperature has finished... 
+The acceptance rate: 0.00213146
+The energy E = 0.00208734
+*************************************************
+Stage 50 with T = 7.6945e-12
+50 th change of temperature has finished... 
+The acceptance rate: 0.00197124
+The energy E = 0.0020856
+*************************************************
+Stage 51 with T = 7.30977e-12
+51 th change of temperature has finished... 
+The acceptance rate: 0.00198269
+The energy E = 0.00208393
+*************************************************
+Stage 52 with T = 6.94428e-12
+52 th change of temperature has finished... 
+The acceptance rate: 0.00187016
+The energy E = 0.00208223
+*************************************************
+Stage 53 with T = 6.59707e-12
+53 th change of temperature has finished... 
+The acceptance rate: 0.00189018
+The energy E = 0.00208058
+*************************************************
+Stage 54 with T = 6.26722e-12
+54 th change of temperature has finished... 
+The acceptance rate: 0.00187302
+The energy E = 0.00207892
+*************************************************
+Stage 55 with T = 5.95386e-12
+55 th change of temperature has finished... 
+The acceptance rate: 0.00177002
+The energy E = 0.00207748
+*************************************************
+Stage 56 with T = 5.65616e-12
+56 th change of temperature has finished... 
+The acceptance rate: 0.0016346
+The energy E = 0.00207606
+*************************************************
+Stage 57 with T = 5.37335e-12
+57 th change of temperature has finished... 
+The acceptance rate: 0.00159645
+The energy E = 0.00207473
+*************************************************
+Stage 58 with T = 5.10469e-12
+58 th change of temperature has finished... 
+The acceptance rate: 0.00156879
+The energy E = 0.00207339
+*************************************************
+Stage 59 with T = 4.84945e-12
+59 th change of temperature has finished... 
+The acceptance rate: 0.00156593
+The energy E = 0.0020721
+*************************************************
+Stage 60 with T = 4.60698e-12
+60 th change of temperature has finished... 
+The acceptance rate: 0.00151634
+The energy E = 0.00207079
+*************************************************
+Stage 61 with T = 4.37663e-12
+61 th change of temperature has finished... 
+The acceptance rate: 0.00143147
+The energy E = 0.00206964
+*************************************************
+Stage 62 with T = 4.1578e-12
+62 th change of temperature has finished... 
+The acceptance rate: 0.00137711
+The energy E = 0.00206856
+*************************************************
+Stage 63 with T = 3.94991e-12
+63 th change of temperature has finished... 
+The acceptance rate: 0.00147724
+The energy E = 0.00206735
+*************************************************
+Stage 64 with T = 3.75241e-12
+64 th change of temperature has finished... 
+The acceptance rate: 0.00137043
+The energy E = 0.00206629
+*************************************************
+Stage 65 with T = 3.56479e-12
+65 th change of temperature has finished... 
+The acceptance rate: 0.00133801
+The energy E = 0.00206523
+*************************************************
+Stage 66 with T = 3.38655e-12
+66 th change of temperature has finished... 
+The acceptance rate: 0.00131416
+The energy E = 0.00206422
+*************************************************
+Stage 67 with T = 3.21723e-12
+67 th change of temperature has finished... 
+The acceptance rate: 0.00127792
+The energy E = 0.00206321
+*************************************************
+Stage 68 with T = 3.05636e-12
+68 th change of temperature has finished... 
+The acceptance rate: 0.00123024
+The energy E = 0.00206219
+*************************************************
+Stage 69 with T = 2.90355e-12
+69 th change of temperature has finished... 
+The acceptance rate: 0.0012064
+The energy E = 0.00206131
+*************************************************
+Stage 70 with T = 2.75837e-12
+70 th change of temperature has finished... 
+The acceptance rate: 0.00121307
+The energy E = 0.00206038
+*************************************************
+Stage 71 with T = 2.62045e-12
+71 th change of temperature has finished... 
+The acceptance rate: 0.00122261
+The energy E = 0.00205947
+*************************************************
+Stage 72 with T = 2.48943e-12
+72 th change of temperature has finished... 
+The acceptance rate: 0.00115776
+The energy E = 0.00205857
+*************************************************
+Stage 73 with T = 2.36496e-12
+73 th change of temperature has finished... 
+The acceptance rate: 0.00118446
+The energy E = 0.00205767
+*************************************************
+Stage 74 with T = 2.24671e-12
+74 th change of temperature has finished... 
+The acceptance rate: 0.0011282
+The energy E = 0.00205685
+*************************************************
+Stage 75 with T = 2.13437e-12
+75 th change of temperature has finished... 
+The acceptance rate: 0.00104427
+The energy E = 0.00205604
+*************************************************
+Stage 76 with T = 2.02765e-12
+76 th change of temperature has finished... 
+The acceptance rate: 0.00112915
+The energy E = 0.00205522
+*************************************************
+Stage 77 with T = 1.92627e-12
+77 th change of temperature has finished... 
+The acceptance rate: 0.00109386
+The energy E = 0.00205443
+*************************************************
+Stage 78 with T = 1.82996e-12
+78 th change of temperature has finished... 
+The acceptance rate: 0.00105095
+The energy E = 0.00205363
+*************************************************
+Stage 79 with T = 1.73846e-12
+79 th change of temperature has finished... 
+The acceptance rate: 0.000971794
+The energy E = 0.00205294
+*************************************************
+Stage 80 with T = 1.65154e-12
+80 th change of temperature has finished... 
+The acceptance rate: 0.00103951
+The energy E = 0.00205217
+*************************************************
+Stage 81 with T = 1.56896e-12
+81 th change of temperature has finished... 
+The acceptance rate: 0.00102711
+The energy E = 0.00205141
+*************************************************
+Stage 82 with T = 1.49051e-12
+82 th change of temperature has finished... 
+The acceptance rate: 0.00100327
+The energy E = 0.00205067
+*************************************************
+Stage 83 with T = 1.41599e-12
+83 th change of temperature has finished... 
+The acceptance rate: 0.00106907
+The energy E = 0.00204994
+*************************************************
+Stage 84 with T = 1.34519e-12
+84 th change of temperature has finished... 
+The acceptance rate: 0.000962257
+The energy E = 0.00204924
+*************************************************
+Stage 85 with T = 1.27793e-12
+85 th change of temperature has finished... 
+The acceptance rate: 0.000927925
+The energy E = 0.00204864
+*************************************************
+Stage 86 with T = 1.21403e-12
+86 th change of temperature has finished... 
+The acceptance rate: 0.000920296
+The energy E = 0.00204797
+*************************************************
+Stage 87 with T = 1.15333e-12
+87 th change of temperature has finished... 
+The acceptance rate: 0.000925064
+The energy E = 0.00204728
+*************************************************
+Stage 88 with T = 1.09566e-12
+88 th change of temperature has finished... 
+The acceptance rate: 0.00091362
+The energy E = 0.00204662
+*************************************************
+Stage 89 with T = 1.04088e-12
+89 th change of temperature has finished... 
+The acceptance rate: 0.00092411
+The energy E = 0.00204602
+*************************************************
+Stage 90 with T = 9.88836e-13
+90 th change of temperature has finished... 
+The acceptance rate: 0.000964165
+The energy E = 0.00204535
+*************************************************
+Stage 91 with T = 9.39395e-13
+91 th change of temperature has finished... 
+The acceptance rate: 0.000878334
+The energy E = 0.00204476
+*************************************************
+Stage 92 with T = 8.92425e-13
+92 th change of temperature has finished... 
+The acceptance rate: 0.000865936
+The energy E = 0.00204419
+*************************************************
+Stage 93 with T = 8.47804e-13
+93 th change of temperature has finished... 
+The acceptance rate: 0.000864983
+The energy E = 0.00204354
+*************************************************
+Stage 94 with T = 8.05413e-13
+94 th change of temperature has finished... 
+The acceptance rate: 0.000800133
+The energy E = 0.00204297
+*************************************************
+Stage 95 with T = 7.65143e-13
+95 th change of temperature has finished... 
+The acceptance rate: 0.000807762
+The energy E = 0.00204238
+*************************************************
+Stage 96 with T = 7.26886e-13
+96 th change of temperature has finished... 
+The acceptance rate: 0.000819206
+The energy E = 0.00204186
+*************************************************
+Stage 97 with T = 6.90541e-13
+97 th change of temperature has finished... 
+The acceptance rate: 0.000837326
+The energy E = 0.0020413
+*************************************************
+Stage 98 with T = 6.56014e-13
+98 th change of temperature has finished... 
+The acceptance rate: 0.000833511
+The energy E = 0.00204073
+*************************************************
+Stage 99 with T = 6.23214e-13
+99 th change of temperature has finished... 
+The acceptance rate: 0.00077343
+The energy E = 0.00204021
+*************************************************
+Stage 100 with T = 5.92053e-13
+100 th change of temperature has finished... 
+The acceptance rate: 0.000774384
+The energy E = 0.00203967
+*************************************************
+Stage 101 with T = 5.6245e-13
+101 th change of temperature has finished... 
+The acceptance rate: 0.00074482
+The energy E = 0.00203916
+*************************************************
+Stage 102 with T = 5.34328e-13
+102 th change of temperature has finished... 
+The acceptance rate: 0.000731468
+The energy E = 0.00203872
+*************************************************
+Stage 103 with T = 5.07611e-13
+103 th change of temperature has finished... 
+The acceptance rate: 0.000763893
+The energy E = 0.00203824
+*************************************************
+Stage 104 with T = 4.82231e-13
+104 th change of temperature has finished... 
+The acceptance rate: 0.000758171
+The energy E = 0.00203775
+*************************************************
+Stage 105 with T = 4.58119e-13
+105 th change of temperature has finished... 
+The acceptance rate: 0.00078392
+The energy E = 0.00203722
+*************************************************
+Stage 106 with T = 4.35213e-13
+106 th change of temperature has finished... 
+The acceptance rate: 0.000732422
+The energy E = 0.00203675
+*************************************************
+Stage 107 with T = 4.13453e-13
+107 th change of temperature has finished... 
+The acceptance rate: 0.000751495
+The energy E = 0.00203623
+*************************************************
+Stage 108 with T = 3.9278e-13
+108 th change of temperature has finished... 
+The acceptance rate: 0.000694275
+The energy E = 0.00203576
+*************************************************
+Stage 109 with T = 3.73141e-13
+109 th change of temperature has finished... 
+The acceptance rate: 0.000717163
+The energy E = 0.00203534
+*************************************************
+Stage 110 with T = 3.54484e-13
+110 th change of temperature has finished... 
+The acceptance rate: 0.000718117
+The energy E = 0.00203491
+*************************************************
+Stage 111 with T = 3.3676e-13
+111 th change of temperature has finished... 
+The acceptance rate: 0.000652313
+The energy E = 0.00203455
+*************************************************
+Stage 112 with T = 3.19922e-13
+112 th change of temperature has finished... 
+The acceptance rate: 0.00066185
+The energy E = 0.00203412
+*************************************************
+Stage 113 with T = 3.03926e-13
+113 th change of temperature has finished... 
+The acceptance rate: 0.000671387
+The energy E = 0.00203371
+*************************************************
+Stage 114 with T = 2.88729e-13
+114 th change of temperature has finished... 
+The acceptance rate: 0.00067234
+The energy E = 0.00203325
+*************************************************
+Stage 115 with T = 2.74293e-13
+115 th change of temperature has finished... 
+The acceptance rate: 0.000680923
+The energy E = 0.00203278
+*************************************************
+Stage 116 with T = 2.60578e-13
+116 th change of temperature has finished... 
+The acceptance rate: 0.000624657
+The energy E = 0.0020324
+*************************************************
+Stage 117 with T = 2.47549e-13
+117 th change of temperature has finished... 
+The acceptance rate: 0.000610352
+The energy E = 0.00203201
+*************************************************
+Stage 118 with T = 2.35172e-13
+118 th change of temperature has finished... 
+The acceptance rate: 0.000637054
+The energy E = 0.00203167
+*************************************************
+Stage 119 with T = 2.23413e-13
+119 th change of temperature has finished... 
+The acceptance rate: 0.00061512
+The energy E = 0.00203126
+*************************************************
+Stage 120 with T = 2.12243e-13
+120 th change of temperature has finished... 
+The acceptance rate: 0.000639915
+The energy E = 0.00203085
+*************************************************
+Stage 121 with T = 2.01631e-13
+121 th change of temperature has finished... 
+The acceptance rate: 0.000621796
+The energy E = 0.00203044
+*************************************************
+Stage 122 with T = 1.91549e-13
+122 th change of temperature has finished... 
+The acceptance rate: 0.000565529
+The energy E = 0.00203009
+*************************************************
+Stage 123 with T = 1.81972e-13
+123 th change of temperature has finished... 
+The acceptance rate: 0.000622749
+The energy E = 0.0020297
+*************************************************
+Stage 124 with T = 1.72873e-13
+124 th change of temperature has finished... 
+The acceptance rate: 0.00057888
+The energy E = 0.00202936
+*************************************************
+Stage 125 with T = 1.64229e-13
+125 th change of temperature has finished... 
+The acceptance rate: 0.000608444
+The energy E = 0.002029
+*************************************************
+Stage 126 with T = 1.56018e-13
+126 th change of temperature has finished... 
+The acceptance rate: 0.000579834
+The energy E = 0.00202867
+*************************************************
+Stage 127 with T = 1.48217e-13
+127 th change of temperature has finished... 
+The acceptance rate: 0.000564575
+The energy E = 0.00202831
+*************************************************
+Stage 128 with T = 1.40806e-13
+128 th change of temperature has finished... 
+The acceptance rate: 0.000569344
+The energy E = 0.00202796
+*************************************************
+Stage 129 with T = 1.33766e-13
+129 th change of temperature has finished... 
+The acceptance rate: 0.000524521
+The energy E = 0.00202765
+*************************************************
+Stage 130 with T = 1.27078e-13
+130 th change of temperature has finished... 
+The acceptance rate: 0.000546455
+The energy E = 0.00202731
+*************************************************
+Stage 131 with T = 1.20724e-13
+131 th change of temperature has finished... 
+The acceptance rate: 0.000599861
+The energy E = 0.00202694
+*************************************************
+Stage 132 with T = 1.14687e-13
+132 th change of temperature has finished... 
+The acceptance rate: 0.000505447
+The energy E = 0.0020266
+*************************************************
+Stage 133 with T = 1.08953e-13
+133 th change of temperature has finished... 
+The acceptance rate: 0.000565529
+The energy E = 0.00202626
+*************************************************
+Stage 134 with T = 1.03505e-13
+134 th change of temperature has finished... 
+The acceptance rate: 0.000535965
+The energy E = 0.00202592
+*************************************************
+Stage 135 with T = 9.83302e-14
+135 th change of temperature has finished... 
+The acceptance rate: 0.000537872
+The energy E = 0.0020256
+*************************************************
+Stage 136 with T = 9.34136e-14
+136 th change of temperature has finished... 
+The acceptance rate: 0.000540733
+The energy E = 0.00202528
+*************************************************
+Stage 137 with T = 8.8743e-14
+137 th change of temperature has finished... 
+The acceptance rate: 0.000494957
+The energy E = 0.00202499
+*************************************************
+Stage 138 with T = 8.43058e-14
+138 th change of temperature has finished... 
+The acceptance rate: 0.000513077
+The energy E = 0.00202471
+*************************************************
+Stage 139 with T = 8.00905e-14
+139 th change of temperature has finished... 
+The acceptance rate: 0.000509262
+The energy E = 0.00202442
+*************************************************
+Stage 140 with T = 7.6086e-14
+140 th change of temperature has finished... 
+The acceptance rate: 0.00052166
+The energy E = 0.00202417
+*************************************************
+Stage 141 with T = 7.22817e-14
+141 th change of temperature has finished... 
+The acceptance rate: 0.000515938
+The energy E = 0.00202384
+*************************************************
+Stage 142 with T = 6.86676e-14
+142 th change of temperature has finished... 
+The acceptance rate: 0.000514984
+The energy E = 0.00202353
+*************************************************
+Stage 143 with T = 6.52342e-14
+143 th change of temperature has finished... 
+The acceptance rate: 0.000513077
+The energy E = 0.00202324
+*************************************************
+Stage 144 with T = 6.19725e-14
+144 th change of temperature has finished... 
+The acceptance rate: 0.000494957
+The energy E = 0.00202294
+*************************************************
+Stage 145 with T = 5.88739e-14
+145 th change of temperature has finished... 
+The acceptance rate: 0.000486374
+The energy E = 0.00202269
+*************************************************
+Stage 146 with T = 5.59302e-14
+146 th change of temperature has finished... 
+The acceptance rate: 0.000498772
+The energy E = 0.00202243
+*************************************************
+Stage 147 with T = 5.31337e-14
+147 th change of temperature has finished... 
+The acceptance rate: 0.000519753
+The energy E = 0.00202214
+*************************************************
+Stage 148 with T = 5.0477e-14
+148 th change of temperature has finished... 
+The acceptance rate: 0.000514984
+The energy E = 0.00202183
+*************************************************
+Stage 149 with T = 4.79532e-14
+149 th change of temperature has finished... 
+The acceptance rate: 0.000463486
+The energy E = 0.00202154
+*************************************************
+Stage 150 with T = 4.55555e-14
+150 th change of temperature has finished... 
+The acceptance rate: 0.000432014
+The energy E = 0.00202127
+*************************************************
+Stage 151 with T = 4.32777e-14
+151 th change of temperature has finished... 
+The acceptance rate: 0.000477791
+The energy E = 0.00202101
+*************************************************
+Stage 152 with T = 4.11138e-14
+152 th change of temperature has finished... 
+The acceptance rate: 0.0004282
+The energy E = 0.00202075
+*************************************************
+Stage 153 with T = 3.90581e-14
+153 th change of temperature has finished... 
+The acceptance rate: 0.000490189
+The energy E = 0.00202049
+*************************************************
+Stage 154 with T = 3.71052e-14
+154 th change of temperature has finished... 
+The acceptance rate: 0.000445366
+The energy E = 0.00202025
+*************************************************
+Stage 155 with T = 3.525e-14
+155 th change of temperature has finished... 
+The acceptance rate: 0.000471115
+The energy E = 0.00201999
+*************************************************
+Stage 156 with T = 3.34875e-14
+156 th change of temperature has finished... 
+The acceptance rate: 0.000451088
+The energy E = 0.00201971
+*************************************************
+Stage 157 with T = 3.18131e-14
+157 th change of temperature has finished... 
+The acceptance rate: 0.000515938
+The energy E = 0.0020194
+*************************************************
+Stage 158 with T = 3.02224e-14
+158 th change of temperature has finished... 
+The acceptance rate: 0.000462532
+The energy E = 0.00201915
+*************************************************
+Stage 159 with T = 2.87113e-14
+159 th change of temperature has finished... 
+The acceptance rate: 0.00048542
+The energy E = 0.00201891
+*************************************************
+Stage 160 with T = 2.72758e-14
+160 th change of temperature has finished... 
+The acceptance rate: 0.000434875
+The energy E = 0.00201863
+*************************************************
+Stage 161 with T = 2.5912e-14
+161 th change of temperature has finished... 
+The acceptance rate: 0.000425339
+The energy E = 0.00201841
+*************************************************
+Stage 162 with T = 2.46164e-14
+162 th change of temperature has finished... 
+The acceptance rate: 0.000415802
+The energy E = 0.00201818
+*************************************************
+Stage 163 with T = 2.33856e-14
+163 th change of temperature has finished... 
+The acceptance rate: 0.000447273
+The energy E = 0.00201793
+*************************************************
+Stage 164 with T = 2.22163e-14
+164 th change of temperature has finished... 
+The acceptance rate: 0.000416756
+The energy E = 0.00201769
+*************************************************
+Stage 165 with T = 2.11055e-14
+165 th change of temperature has finished... 
+The acceptance rate: 0.000439644
+The energy E = 0.00201741
+*************************************************
+Stage 166 with T = 2.00502e-14
+166 th change of temperature has finished... 
+The acceptance rate: 0.000434875
+The energy E = 0.00201717
+*************************************************
+Stage 167 with T = 1.90477e-14
+167 th change of temperature has finished... 
+The acceptance rate: 0.000383377
+The energy E = 0.00201696
+*************************************************
+Stage 168 with T = 1.80953e-14
+168 th change of temperature has finished... 
+The acceptance rate: 0.000404358
+The energy E = 0.00201676
+*************************************************
+Stage 169 with T = 1.71905e-14
+169 th change of temperature has finished... 
+The acceptance rate: 0.000392914
+The energy E = 0.00201654
+*************************************************
+Stage 170 with T = 1.6331e-14
+170 th change of temperature has finished... 
+The acceptance rate: 0.000402451
+The energy E = 0.00201634
+*************************************************
+Stage 171 with T = 1.55145e-14
+171 th change of temperature has finished... 
+The acceptance rate: 0.000415802
+The energy E = 0.00201612
+*************************************************
+Stage 172 with T = 1.47387e-14
+172 th change of temperature has finished... 
+The acceptance rate: 0.000378609
+The energy E = 0.00201589
+*************************************************
+Stage 173 with T = 1.40018e-14
+173 th change of temperature has finished... 
+The acceptance rate: 0.00039196
+The energy E = 0.00201566
+*************************************************
+Stage 174 with T = 1.33017e-14
+174 th change of temperature has finished... 
+The acceptance rate: 0.000392914
+The energy E = 0.00201545
+*************************************************
+Stage 175 with T = 1.26366e-14
+175 th change of temperature has finished... 
+The acceptance rate: 0.000382423
+The energy E = 0.00201528
+*************************************************
+Stage 176 with T = 1.20048e-14
+176 th change of temperature has finished... 
+The acceptance rate: 0.00038147
+The energy E = 0.00201509
+*************************************************
+Stage 177 with T = 1.14045e-14
+177 th change of temperature has finished... 
+The acceptance rate: 0.000374794
+The energy E = 0.00201491
+*************************************************
+Stage 178 with T = 1.08343e-14
+178 th change of temperature has finished... 
+The acceptance rate: 0.000372887
+The energy E = 0.00201471
+*************************************************
+Stage 179 with T = 1.02926e-14
+179 th change of temperature has finished... 
+The acceptance rate: 0.000367165
+The energy E = 0.00201456
+*************************************************
+Stage 180 with T = 9.77798e-15
+180 th change of temperature has finished... 
+The acceptance rate: 0.000419617
+The energy E = 0.00201433
+*************************************************
+Stage 181 with T = 9.28908e-15
+181 th change of temperature has finished... 
+The acceptance rate: 0.000364304
+The energy E = 0.00201416
+*************************************************
+Stage 182 with T = 8.82462e-15
+182 th change of temperature has finished... 
+The acceptance rate: 0.000387192
+The energy E = 0.00201395
+*************************************************
+Stage 183 with T = 8.38339e-15
+183 th change of temperature has finished... 
+The acceptance rate: 0.000362396
+The energy E = 0.00201378
+*************************************************
+Stage 184 with T = 7.96422e-15
+184 th change of temperature has finished... 
+The acceptance rate: 0.00041008
+The energy E = 0.00201351
+*************************************************
+Stage 185 with T = 7.56601e-15
+185 th change of temperature has finished... 
+The acceptance rate: 0.000380516
+The energy E = 0.00201331
+*************************************************
+Stage 186 with T = 7.18771e-15
+186 th change of temperature has finished... 
+The acceptance rate: 0.000394821
+The energy E = 0.00201307
+*************************************************
+Stage 187 with T = 6.82833e-15
+187 th change of temperature has finished... 
+The acceptance rate: 0.000361443
+The energy E = 0.00201289
+*************************************************
+Stage 188 with T = 6.48691e-15
+188 th change of temperature has finished... 
+The acceptance rate: 0.000364304
+The energy E = 0.00201275
+*************************************************
+Stage 189 with T = 6.16256e-15
+189 th change of temperature has finished... 
+The acceptance rate: 0.000368118
+The energy E = 0.00201253
+*************************************************
+Stage 190 with T = 5.85444e-15
+190 th change of temperature has finished... 
+The acceptance rate: 0.000354767
+The energy E = 0.00201234
+*************************************************
+Stage 191 with T = 5.56171e-15
+191 th change of temperature has finished... 
+The acceptance rate: 0.000349998
+The energy E = 0.00201218
+*************************************************
+Stage 192 with T = 5.28363e-15
+192 th change of temperature has finished... 
+The acceptance rate: 0.000336647
+The energy E = 0.002012
+*************************************************
+Stage 193 with T = 5.01945e-15
+193 th change of temperature has finished... 
+The acceptance rate: 0.000356674
+The energy E = 0.00201179
+*************************************************
+Stage 194 with T = 4.76847e-15
+194 th change of temperature has finished... 
+The acceptance rate: 0.000350952
+The energy E = 0.0020116
+*************************************************
+Stage 195 with T = 4.53005e-15
+195 th change of temperature has finished... 
+The acceptance rate: 0.000337601
+The energy E = 0.00201146
+*************************************************
+Stage 196 with T = 4.30355e-15
+196 th change of temperature has finished... 
+The acceptance rate: 0.000356674
+The energy E = 0.00201128
+*************************************************
+Stage 197 with T = 4.08837e-15
+197 th change of temperature has finished... 
+The acceptance rate: 0.000380516
+The energy E = 0.00201112
+*************************************************
+Stage 198 with T = 3.88395e-15
+198 th change of temperature has finished... 
+The acceptance rate: 0.000344276
+The energy E = 0.00201096
+*************************************************
+Stage 199 with T = 3.68975e-15
+199 th change of temperature has finished... 
+The acceptance rate: 0.00036335
+The energy E = 0.00201077
+*************************************************
+Stage 200 with T = 3.50527e-15
+200 th change of temperature has finished... 
+The acceptance rate: 0.000336647
+The energy E = 0.0020106
+*************************************************
